@@ -120,3 +120,5 @@
    git clone [https://github.com/artem2001main-tech/storyboard-timeline-planner.git](https://github.com/artem2001main-tech/storyboard-timeline-planner.git)
 2. Перейти в папку: `cd storyboard-timeline-planner`
 3. Відкрити `index.html` у браузері або запустити локальний сервер (Live Server у VS Code або `npx serve`).
+
+Статус: опубліковано на GitHub Pages: [https://artem2001main-tech.github.io/storyboard-timeline-planner/]
