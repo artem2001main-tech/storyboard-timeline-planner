@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Форма зворотного зв’язку та пропозицій щодо сцен і проєктів розкадровки з валідацією у браузері."
+    />
+    <title>Зворотний зв’язок — Storyboard &amp; Timeline Planner</title>
+  </head>
+  <body>
+    <a href="#main-content">Перейти до основного вмісту</a>
+
+    <header>
+      <p>Storyboard &amp; Timeline Planner</p>
+      <nav aria-label="Основна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="scenes.html">Таймлайн і сцени</a></li>
+          <li><a href="feedback.html" aria-current="page">Зворотний зв’язок</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <h1>Зворотний зв’язок і пропозиція сцени</h1>
+      <p>
+        Заповніть форму, щоб надіслати зауваження щодо інтерфейсу або запропонувати нову сцену
+        для розкадровки. Поля, позначені зірочкою, є обов’язковими.
+      </p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Контактні дані та тип звернення</legend>
+
+          <p>
+            <label for="author-name">Ім’я або псевдонім *</label>
+            <input
+              type="text"
+              id="author-name"
+              name="authorName"
+              required
+              minlength="2"
+              maxlength="60"
+              autocomplete="name"
+              aria-describedby="author-name-hint"
+            />
+            <span id="author-name-hint">Від 2 до 60 символів.</span>
+          </p>
+
+          <p>
+            <label for="author-email">Електронна пошта *</label>
+            <input
+              type="email"
+              id="author-email"
+              name="authorEmail"
+              required
+              autocomplete="email"
+              aria-describedby="author-email-hint"
+            />
+            <span id="author-email-hint">Формат у вигляді name@example.com.</span>
+          </p>
+
+          <p>
+            <label for="topic-type">Категорія звернення *</label>
+            <select id="topic-type" name="topicType" required>
+              <option value="">Оберіть категорію</option>
+              <option value="scene-idea">Пропозиція нової сцени</option>
+              <option value="timeline-feedback">Зауваження до таймлайну</option>
+              <option value="accessibility">Питання доступності та зручності</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Параметри сцени та коментар</legend>
+
+          <p>
+            <label for="scene-duration">Тривалість сцени (секунд)</label>
+            <input
+              type="number"
+              id="scene-duration"
+              name="sceneDuration"
+              min="1"
+              max="600"
+              step="1"
+              value="15"
+              aria-describedby="scene-duration-hint"
+            />
+            <span id="scene-duration-hint">Допустиме значення від 1 до 600 секунд.</span>
+          </p>
+
+          <p>
+            <label for="target-date">Бажана дата перегляду</label>
+            <input type="date" id="target-date" name="targetDate" />
+          </p>
+
+          <p>
+            <label for="message-text">Опис сцени або коментар *</label>
+            <textarea
+              id="message-text"
+              name="messageText"
+              rows="5"
+              required
+              minlength="10"
+              maxlength="1000"
+              aria-describedby="message-text-hint"
+            ></textarea>
+            <span id="message-text-hint">Мінімум 10 символів.</span>
+          </p>
+        </fieldset>
+
+        <button type="submit">Надіслати форму</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>
+        <a href="index.html">Повернутися на головну сторінку</a>
+      </p>
+    </footer>
+  </body>
+</html>
