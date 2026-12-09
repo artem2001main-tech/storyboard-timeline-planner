@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-labelledby="title-sb">
+  <title id="title-sb">Схема розкадровки з чотирьох послідовних кадрів</title>
+  <rect width="640" height="240" fill="#1e2430" />
+  <rect x="24" y="32" width="136" height="140" rx="8" fill="#2d3748" stroke="#63b3ed" stroke-width="2" />
+  <rect x="176" y="32" width="136" height="140" rx="8" fill="#2d3748" stroke="#63b3ed" stroke-width="2" />
+  <rect x="328" y="32" width="136" height="140" rx="8" fill="#2d3748" stroke="#63b3ed" stroke-width="2" />
+  <rect x="480" y="32" width="136" height="140" rx="8" fill="#2d3748" stroke="#63b3ed" stroke-width="2" />
+  <text x="92" y="108" fill="#ffffff" font-size="16" text-anchor="middle" font-family="sans-serif">Кадр 01</text>
+  <text x="244" y="108" fill="#ffffff" font-size="16" text-anchor="middle" font-family="sans-serif">Кадр 02</text>
+  <text x="396" y="108" fill="#ffffff" font-size="16" text-anchor="middle" font-family="sans-serif">Кадр 03</text>
+  <text x="548" y="108" fill="#ffffff" font-size="16" text-anchor="middle" font-family="sans-serif">Кадр 04</text>
+  <text x="320" y="210" fill="#cbd5e0" font-size="14" text-anchor="middle" font-family="sans-serif">Storyboard &amp; Timeline Planner — послідовність сцен</text>
+</svg>

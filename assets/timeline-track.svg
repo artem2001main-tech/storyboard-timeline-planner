@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title-tl">
+  <title id="title-tl">Візуальна шкала часу з відрізками сцен та таймкодами</title>
+  <rect width="640" height="160" fill="#171923" />
+  <line x1="24" y1="40" x2="616" y2="40" stroke="#718096" stroke-width="2" />
+  <rect x="24" y="64" width="180" height="56" rx="6" fill="#2b6cb0" />
+  <rect x="212" y="64" width="220" height="56" rx="6" fill="#2c7a7b" />
+  <rect x="440" y="64" width="176" height="56" rx="6" fill="#6b46c1" />
+  <text x="114" y="97" fill="#ffffff" font-size="14" text-anchor="middle" font-family="sans-serif">00:00 — 00:15 (Intro)</text>
+  <text x="322" y="97" fill="#ffffff" font-size="14" text-anchor="middle" font-family="sans-serif">00:15 — 00:42 (Main)</text>
+  <text x="528" y="97" fill="#ffffff" font-size="14" text-anchor="middle" font-family="sans-serif">00:42 — 01:00 (Outro)</text>
+</svg>
