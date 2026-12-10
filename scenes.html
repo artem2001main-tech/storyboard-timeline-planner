@@ -8,94 +8,135 @@
       content="Перелік сцен таймлайну, хронометраж, типи планів і монтажні нотатки проєкту розкадровки."
     />
     <title>Таймлайн і сцени — Storyboard &amp; Timeline Planner</title>
+    <link rel="stylesheet" href="styles/main.css" />
   </head>
   <body>
-    <a href="#main-content">Перейти до основного вмісту</a>
+    <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
 
-    <header>
-      <p>Storyboard &amp; Timeline Planner</p>
-      <nav aria-label="Основна навігація">
-        <ul>
-          <li><a href="index.html">Головна</a></li>
-          <li><a href="scenes.html" aria-current="page">Таймлайн і сцени</a></li>
-          <li><a href="feedback.html">Зворотний зв’язок</a></li>
-        </ul>
-      </nav>
-    </header>
+    <div class="page-layout">
+      <header class="site-header">
+        <p class="site-logo">Storyboard &amp; Timeline Planner</p>
+        <nav aria-label="Основна навігація">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Головна</a></li>
+            <li><a class="nav-link" href="scenes.html" aria-current="page">Таймлайн і сцени</a></li>
+            <li><a class="nav-link" href="feedback.html">Зворотний зв’язок</a></li>
+          </ul>
+        </nav>
+      </header>
 
-    <main id="main-content">
-      <h1>Таймлайн і сцени проєкту розкадровки</h1>
-      <p>
-        Перелік кадрів для демонстраційного проєкту «Огляд робочого процесу монтажу» (60 секунд,
-        30 fps).
-      </p>
+      <main class="main-content" id="main-content">
+        <section class="content-block" aria-labelledby="timeline-visual-heading">
+          <h1 id="timeline-visual-heading">Таймлайн і сцени проєкту розкадровки</h1>
+          <p>
+            Перелік кадрів для демонстраційного проєкту «Огляд робочого процесу монтажу» (60 секунд,
+            30 fps).
+          </p>
+          <figure class="media-figure">
+            <img
+              src="assets/timeline-track.svg"
+              alt="Візуальна шкала часу з трьома сегментами: вступ, основна частина та фінал"
+              width="640"
+              height="160"
+            />
+            <figcaption>Розподіл сцен за часовими інтервалами на таймлайні.</figcaption>
+          </figure>
+        </section>
 
-      <section aria-labelledby="timeline-visual-heading">
-        <h2 id="timeline-visual-heading">Візуальний розподіл на часовій шкалі</h2>
-        <figure>
-          <img
-            src="assets/timeline-track.svg"
-            alt="Візуальна шкала часу з трьома сегментами: вступ, основна частина та фінал"
-            width="640"
-            height="160"
-          />
-          <figcaption>Розподіл сцен за часовими інтервалами на таймлайні.</figcaption>
-        </figure>
-      </section>
+        <section class="content-block" aria-labelledby="scene-cards-heading">
+          <h2 id="scene-cards-heading">Картки сцен поточного епізоду</h2>
+          <div class="cards-grid">
+            <article class="card">
+              <h3 class="card-title">01. Відкриття епізоду</h3>
+              <p class="card-body">
+                Таймкод: 00:00 — 00:15. Загальний план. Динамічний вхід із акцентом на головну тезу
+                та фоновий ритм.
+              </p>
+              <div class="card-footer">
+                <a class="btn" href="feedback.html">Додати правку</a>
+              </div>
+            </article>
 
-      <section aria-labelledby="scenes-table-heading">
-        <h2 id="scenes-table-heading">Таблиця сцен і монтажних нотаток</h2>
-        <table>
-          <caption>Плановані сцени відеопроєкту на таймлайні</caption>
-          <thead>
-            <tr>
-              <th scope="col">Сцена</th>
-              <th scope="col">Таймкод</th>
-              <th scope="col">Тип плану</th>
-              <th scope="col">Нотатки до монтажу</th>
-              <th scope="col">Статус</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">01. Відкриття епізоду</th>
-              <td>00:00 — 00:15</td>
-              <td>Загальний план</td>
-              <td>Динамічний вхід із акцентом на головну тезу та фоновий ритм.</td>
-              <td>Готово</td>
-            </tr>
-            <tr>
-              <th scope="row">02. Розбір структури</th>
-              <td>00:15 — 00:42</td>
-              <td>Середній / Крупний</td>
-              <td>Показати послідовність кадрів, виділити ключові переходи та таймінги.</td>
-              <td>У роботі</td>
-            </tr>
-            <tr>
-              <th scope="row">03. Підсумок і фінал</th>
-              <td>00:42 — 01:00</td>
-              <td>Перехід / Фінал</td>
-              <td>Плавне згасання звуку та фінальна картка з висновками.</td>
-              <td>Чернетка</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
+            <article class="card">
+              <h3 class="card-title">02. Розбір структури</h3>
+              <p class="card-body">
+                Таймкод: 00:15 — 00:42. Середній та крупний план. Показ послідовності кадрів і
+                ключових переходів.
+              </p>
+              <div class="card-footer">
+                <a class="btn" href="feedback.html">Додати правку</a>
+              </div>
+            </article>
 
-      <section aria-labelledby="rules-heading">
-        <h2 id="rules-heading">Критерії опису кожної сцени</h2>
+            <article class="card">
+              <h3 class="card-title">03. Підсумок і фінал</h3>
+              <p class="card-body">
+                Таймкод: 00:42 — 01:00. Перехід і фінальна картка. Плавне згасання звуку та підсумкові
+                тези.
+              </p>
+              <div class="card-footer">
+                <a class="btn" href="feedback.html">Додати правку</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-block" aria-labelledby="scenes-table-heading">
+          <h2 id="scenes-table-heading">Таблиця сцен і монтажних нотаток</h2>
+          <div class="table-wrap">
+            <table class="scenes-table">
+              <caption>Плановані сцени відеопроєкту на таймлайні</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Сцена</th>
+                  <th scope="col">Таймкод</th>
+                  <th scope="col">Тип плану</th>
+                  <th scope="col">Нотатки до монтажу</th>
+                  <th scope="col">Статус</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">01. Відкриття епізоду</th>
+                  <td>00:00 — 00:15</td>
+                  <td>Загальний план</td>
+                  <td>Динамічний вхід із акцентом на головну тезу та фоновий ритм.</td>
+                  <td>Готово</td>
+                </tr>
+                <tr>
+                  <th scope="row">02. Розбір структури</th>
+                  <td>00:15 — 00:42</td>
+                  <td>Середній / Крупний</td>
+                  <td>Показати послідовність кадрів, виділити ключові переходи та таймінги.</td>
+                  <td>У роботі</td>
+                </tr>
+                <tr>
+                  <th scope="row">03. Підсумок і фінал</th>
+                  <td>00:42 — 01:00</td>
+                  <td>Перехід / Фінал</td>
+                  <td>Плавне згасання звуку та фінальна картка з висновками.</td>
+                  <td>Чернетка</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar" aria-labelledby="rules-heading">
+        <h2 id="rules-heading">Критерії опису сцени</h2>
         <ul>
           <li>Чіткий таймкод початку і завершення без накладання сусідніх кадрів.</li>
           <li>Конкретний опис візуального акценту та звукового супроводу.</li>
           <li>Актуальний статус готовності сцени перед переходом до монтажу.</li>
         </ul>
-      </section>
-    </main>
+      </aside>
 
-    <footer>
-      <p>
-        <a href="feedback.html">Запропонувати нову сцену або надіслати відгук</a>
-      </p>
-    </footer>
+      <footer class="site-footer">
+        <p>
+          <a href="feedback.html">Запропонувати нову сцену або надіслати відгук</a>
+        </p>
+      </footer>
+    </div>
   </body>
 </html>
