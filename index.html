@@ -8,85 +8,109 @@
       content="Головна сторінка вебплатформи для інтерактивного планування розкадровок і таймлайну відеопроєктів."
     />
     <title>Головна — Storyboard &amp; Timeline Planner</title>
+    <link rel="stylesheet" href="styles/main.css" />
   </head>
   <body>
-    <a href="#main-content">Перейти до основного вмісту</a>
+    <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
 
-    <header>
-      <p>Storyboard &amp; Timeline Planner</p>
-      <nav aria-label="Основна навігація">
-        <ul>
-          <li><a href="index.html" aria-current="page">Головна</a></li>
-          <li><a href="scenes.html">Таймлайн і сцени</a></li>
-          <li><a href="feedback.html">Зворотний зв’язок</a></li>
-        </ul>
-      </nav>
-    </header>
+    <div class="page-layout">
+      <header class="site-header">
+        <p class="site-logo">Storyboard &amp; Timeline Planner</p>
+        <nav aria-label="Основна навігація">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html" aria-current="page">Головна</a></li>
+            <li><a class="nav-link" href="scenes.html">Таймлайн і сцени</a></li>
+            <li><a class="nav-link" href="feedback.html">Зворотний зв’язок</a></li>
+          </ul>
+        </nav>
+      </header>
 
-    <main id="main-content">
-      <h1>Вебплатформа для інтерактивного планування розкадровок і таймлайну</h1>
-      <p>
-        Навчальний вебзастосунок для підготовки структури відеороликів, розподілу сцен на часовій
-        шкалі, фіксації таймкодів, типів планів і монтажних нотаток.
-      </p>
-
-      <img src="assets/decor-accent.svg" alt="" width="320" height="24" />
-
-      <section aria-labelledby="overview-heading">
-        <h2 id="overview-heading">Призначення та ключові можливості</h2>
-        <p>
-          Платформа допомагає систематизувати підготовку до монтажу ще до початку збирання
-          епізодів у відеоредакторі.
-        </p>
-        <ul>
-          <li>Ведення списку проєктів розкадровок із хронометражем і частотою кадрів.</li>
-          <li>Упорядкування сцен на таймлайні з вказівкою початку, кінця та типу кадру.</li>
-          <li>Фіксація приміток щодо звуку, переходів і готовності кожного фрагмента.</li>
-        </ul>
-        <figure>
-          <img
-            src="assets/storyboard-overview.svg"
-            alt="Схема розкадровки з чотирьох послідовних кадрів відеопроєкту"
-            width="640"
-            height="240"
-          />
-          <figcaption>Приклад базової послідовності кадрів у розкадровці проєкту.</figcaption>
-        </figure>
-      </section>
-
-      <section aria-labelledby="entities-heading">
-        <h2 id="entities-heading">Основні сутності предметної області</h2>
-        <article>
-          <h3>Проєкт розкадровки (Project)</h3>
+      <main class="main-content" id="main-content">
+        <section class="content-block" aria-labelledby="hero-heading">
+          <h1 id="hero-heading">Вебплатформа для інтерактивного планування розкадровок і таймлайну</h1>
           <p>
-            Об’єднує сцени одного відеоролика, містить назву, опис концепції, цільову тривалість і
-            параметри кадрової частоти.
+            Навчальний вебзастосунок для підготовки структури відеороликів, розподілу сцен на часовій
+            шкалі, фіксації таймкодів, типів планів і монтажних нотаток.
           </p>
-        </article>
-        <article>
-          <h3>Сцена таймлайну (Scene)</h3>
-          <p>
-            Описує окремий фрагмент ролика з прив’язкою до проєкту, таймкодами, типом плану,
-            монтажними нотатками та статусом готовності.
-          </p>
-        </article>
-      </section>
+          <img src="assets/decor-accent.svg" alt="" width="320" height="24" />
+        </section>
 
-      <aside aria-labelledby="roadmap-heading">
+        <section class="content-block" aria-labelledby="overview-heading">
+          <h2 id="overview-heading">Призначення та ключові можливості</h2>
+          <p>
+            Платформа допомагає систематизувати підготовку до монтажу ще до початку збирання
+            епізодів у відеоредакторі.
+          </p>
+          <ul>
+            <li>Ведення списку проєктів розкадровок із хронометражем і частотою кадрів.</li>
+            <li>Упорядкування сцен на таймлайні з вказівкою початку, кінця та типу кадру.</li>
+            <li>Фіксація приміток щодо звуку, переходів і готовності кожного фрагмента.</li>
+          </ul>
+          <figure class="media-figure">
+            <img
+              src="assets/storyboard-overview.svg"
+              alt="Схема розкадровки з чотирьох послідовних кадрів відеопроєкту"
+              width="640"
+              height="240"
+            />
+            <figcaption>Приклад базової послідовності кадрів у розкадровці проєкту.</figcaption>
+          </figure>
+        </section>
+
+        <section class="content-block" aria-labelledby="entities-heading">
+          <h2 id="entities-heading">Основні сутності та модулі проєкту</h2>
+          <div class="cards-grid">
+            <article class="card">
+              <h3 class="card-title">Проєкт розкадровки (Project)</h3>
+              <p class="card-body">
+                Об’єднує сцени одного відеоролика, містить назву, опис концепції, цільову тривалість
+                і параметри кадрової частоти.
+              </p>
+              <div class="card-footer">
+                <a class="btn" href="scenes.html">Переглянути сцени</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Сцена таймлайну (Scene)</h3>
+              <p class="card-body">
+                Описує окремий фрагмент ролика з прив’язкою до проєкту, таймкодами, типом плану,
+                монтажними нотатками та статусом готовності.
+              </p>
+              <div class="card-footer">
+                <a class="btn" href="scenes.html">Відкрити таймлайн</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Рецензування та нотатки</h3>
+              <p class="card-body">
+                Дозволяє надсилати правки до таймінгу, пропонувати нові кадри та фіксувати зауваження
+                щодо зручності роботи.
+              </p>
+              <div class="card-footer">
+                <a class="btn" href="feedback.html">Запропонувати сцену</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar" aria-labelledby="roadmap-heading">
         <h2 id="roadmap-heading">Етапи розвитку проєкту</h2>
         <ol>
           <li>Середовище розробки, Git і стартова сторінка на GitHub Pages.</li>
           <li>Семантична розмітка трьох сторінок, форма з валідацією і доступність.</li>
-          <li>Макет на CSS Grid та Flexbox, дизайн-система і клієнтська логіка.</li>
+          <li>Макет на CSS Grid та Flexbox, сітка карток і оформлення форми.</li>
         </ol>
       </aside>
-    </main>
 
-    <footer>
-      <p>
-        Наскрізний проєкт курсу «Вебпрограмування» ·
-        <a href="https://github.com/artem2001main-tech/storyboard-timeline-planner">Репозиторій GitHub</a>
-      </p>
-    </footer>
+      <footer class="site-footer">
+        <p>
+          Наскрізний проєкт курсу «Вебпрограмування» ·
+          <a href="https://github.com/artem2001main-tech/storyboard-timeline-planner">Репозиторій GitHub</a>
+        </p>
+      </footer>
+    </div>
   </body>
 </html>
