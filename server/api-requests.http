@@ -1,0 +1,53 @@
+@baseUrl = http://localhost:4000/api/v1
+
+### 1. Перевірка стану сервера (Healthcheck)
+GET {{baseUrl}}/health
+
+### 2. Отримати перелік сцен з пагінацією, фільтрацією та сортуванням (200 OK)
+GET {{baseUrl}}/scenes?page=1&limit=3&category=main&sortBy=durationSec&order=desc
+
+### 3. Отримати одну сцену за ID (200 OK)
+GET {{baseUrl}}/scenes/sc-01
+
+### 4. Отримати неіснуючу сцену (404 Not Found — єдиний формат помилки)
+GET {{baseUrl}}/scenes/non-existent-id
+
+### 5. Створити нову сцену (201 Created + Location header)
+POST {{baseUrl}}/scenes
+Content-Type: application/json
+
+{
+  "code": "SC-07",
+  "timecode": "00:01:12:00",
+  "durationSec": 14,
+  "category": "main",
+  "shotType": "Крупний план",
+  "status": "У роботі",
+  "summary": "Фінальний акцент на монтажному таймлайні перед титрами.",
+  "notes": "Перевірити баланс голосу та музики."
+}
+
+### 6. Помилка валідації при створенні сцени з некоректними даними (422 Unprocessable Entity)
+POST {{baseUrl}}/scenes
+Content-Type: application/json
+
+{
+  "code": "X",
+  "timecode": "00",
+  "durationSec": -5,
+  "category": "invalid-category",
+  "shotType": "",
+  "summary": "ok"
+}
+
+### 7. Частково оновити сцену (200 OK)
+PATCH {{baseUrl}}/scenes/sc-03
+Content-Type: application/json
+
+{
+  "status": "Готово",
+  "notes": "Таймінг склеювання перевірено та затверджено."
+}
+
+### 8. Видалити сцену (204 No Content)
+DELETE {{baseUrl}}/scenes/sc-06
