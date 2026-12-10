@@ -1,33 +1,20 @@
 {
   "name": "storyboard-timeline-planner",
   "version": "1.0.0",
-  "description": "- **Публічний репозиторій:** https://github.com/artem2001main-tech/storyboard-timeline-planner\r - **Опублікована стартова сторінка (GitHub Pages):** https://artem2001main-tech.github.io/storyboard-timeline-planner/",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs"
-  },
+  "type": "module",
+  "private": true,
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "lint": "eslint \"src/**/*.ts\"",
-    "format": "prettier --write \"src/**/*.ts\" \"*.json\"",
-    "format:check": "prettier --check \"src/**/*.ts\" \"*.json\"",
+    "format": "prettier --write \"src/**/*.ts\" \"*.json\" \"*.mjs\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"*.json\" \"*.mjs\"",
     "build": "npm run typecheck && vite build",
     "preview": "vite preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/artem2001main-tech/storyboard-timeline-planner.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/artem2001main-tech/storyboard-timeline-planner/issues"
-  },
-  "homepage": "https://github.com/artem2001main-tech/storyboard-timeline-planner#readme",
   "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^26.6.11",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.16.0",

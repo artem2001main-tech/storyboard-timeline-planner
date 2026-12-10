@@ -1,14 +1,17 @@
 import { resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
+
+const rootDir = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineConfig({
   base: "./",
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, "index.html"),
-        scenes: resolve(__dirname, "scenes.html"),
-        feedback: resolve(__dirname, "feedback.html"),
+        main: resolve(rootDir, "index.html"),
+        scenes: resolve(rootDir, "scenes.html"),
+        feedback: resolve(rootDir, "feedback.html"),
       },
     },
   },
