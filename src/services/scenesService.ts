@@ -51,10 +51,7 @@ export function parseScenesPayload(rawData: unknown): Scene[] {
   return validScenes;
 }
 
-export async function fetchScenes(
-  url: string,
-  signal?: AbortSignal,
-): Promise<ApiResult<Scene[]>> {
+export async function fetchScenes(url: string, signal?: AbortSignal): Promise<ApiResult<Scene[]>> {
   const response = await fetch(url, { signal });
   if (!response.ok) {
     throw new Error(`HTTP ${response.status}`);
