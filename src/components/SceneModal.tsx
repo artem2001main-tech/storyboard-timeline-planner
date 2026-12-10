@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type MouseEvent } from "react";
 import type { Scene } from "../types/storyboard";
 
 interface SceneModalProps {
@@ -22,7 +22,7 @@ export function SceneModal({ scene, onClose }: SceneModalProps) {
     }
   }, [scene]);
 
-  const handleBackdropClick = (event: React.MouseEvent<HTMLDialogElement>) => {
+  const handleBackdropClick = (event: MouseEvent<HTMLDialogElement>) => {
     if (event.target === dialogRef.current) {
       onClose();
     }

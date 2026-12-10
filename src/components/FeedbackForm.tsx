@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import type { FeedbackFormState, FeedbackTopic } from "../types/storyboard";
 
 const INITIAL_FORM: FeedbackFormState = {
@@ -14,7 +14,7 @@ export function FeedbackForm() {
   const [submittedSummary, setSubmittedSummary] = useState<FeedbackFormState | null>(null);
   const [errorText, setErrorText] = useState<string>("");
 
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
     if (!formState.authorName.trim() || !formState.email.trim() || !formState.message.trim()) {
@@ -53,9 +53,7 @@ export function FeedbackForm() {
             id="fb-email"
             type="email"
             value={formState.email}
-            onChange={(event) =>
-              setFormState((prev) => ({ ...prev, email: event.target.value }))
-            }
+            onChange={(event) => setFormState((prev) => ({ ...prev, email: event.target.value }))}
           />
         </div>
 
@@ -84,9 +82,7 @@ export function FeedbackForm() {
             id="fb-message"
             rows={4}
             value={formState.message}
-            onChange={(event) =>
-              setFormState((prev) => ({ ...prev, message: event.target.value }))
-            }
+            onChange={(event) => setFormState((prev) => ({ ...prev, message: event.target.value }))}
           />
         </div>
 
@@ -117,8 +113,8 @@ export function FeedbackForm() {
         <div className="form-confirmation" role="status">
           <h3>Звернення зафіксовано</h3>
           <p>
-            Дякуємо, <strong>{submittedSummary.authorName}</strong> ({submittedSummary.email}). Тема:{" "}
-            <strong>{submittedSummary.topic}</strong>.
+            Дякуємо, <strong>{submittedSummary.authorName}</strong> ({submittedSummary.email}).
+            Тема: <strong>{submittedSummary.topic}</strong>.
           </p>
           <p>{submittedSummary.message}</p>
         </div>

@@ -1,3 +1,4 @@
+import type { ChangeEvent } from "react";
 import type { FilterCategory, SceneFilters } from "../types/storyboard";
 
 interface SceneFiltersBarProps {
@@ -13,7 +14,7 @@ export function SceneFiltersBar({
   onQueryChange,
   onReset,
 }: SceneFiltersBarProps) {
-  const handleSelectChange = (event: React.ChangeEvent<HTMLSelectElement>) => {
+  const handleSelectChange = (event: ChangeEvent<HTMLSelectElement>) => {
     const val = event.target.value;
     if (val === "all" || val === "intro" || val === "main" || val === "outro") {
       onCategoryChange(val);
@@ -24,11 +25,7 @@ export function SceneFiltersBar({
     <div className="filters-bar" role="region" aria-label="Фільтрація та пошук сцен">
       <div className="filter-field">
         <label htmlFor="filter-category">Етап таймлайну</label>
-        <select
-          id="filter-category"
-          value={filters.category}
-          onChange={handleSelectChange}
-        >
+        <select id="filter-category" value={filters.category} onChange={handleSelectChange}>
           <option value="all">Усі етапи</option>
           <option value="intro">Вступ (Intro)</option>
           <option value="main">Основна частина (Main)</option>
